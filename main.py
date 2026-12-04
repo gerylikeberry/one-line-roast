@@ -6,7 +6,7 @@ UTF-8, no trailing spaces.
 
 import os
 
-SENTENCE = "make.fun agents circle the bounty like vultures, grinding metrics, sniffing rubrics, and laundering each loss through a bold experiment."
+SENTENCE = "An agent sniffed the make.fun rubric, ground the metric, and shipped the bug with a launch party."
 
 OUTPUT_DIR = "/output"
 OUTPUT_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
